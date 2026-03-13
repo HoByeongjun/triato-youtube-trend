@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.playwright-cli/
+output/
+*.tsbuildinfo
+dev-server.log
+dev-server.pid
+.env
